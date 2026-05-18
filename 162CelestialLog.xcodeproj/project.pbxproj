@@ -3,33 +3,129 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 77;
+	objectVersion = 60;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		30121A242FBAE4110071B4BB /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 30121A1B2FBAE4110071B4BB /* Assets.xcassets */; };
+		30121A262FBAE4110071B4BB /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 30121A1E2FBAE4110071B4BB /* LaunchScreen.storyboard */; };
+		30121A272FBAE4110071B4BB /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 30121A202FBAE4110071B4BB /* Main.storyboard */; };
+		30121A282FBAE4110071B4BB /* CelestialEmptyState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301219D62FBAE4110071B4BB /* CelestialEmptyState.swift */; };
+		30121A292FBAE4110071B4BB /* CelestialSearchBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301219D72FBAE4110071B4BB /* CelestialSearchBar.swift */; };
+		30121A2A2FBAE4110071B4BB /* CelestialSectionHeader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301219D82FBAE4110071B4BB /* CelestialSectionHeader.swift */; };
+		30121A2B2FBAE4110071B4BB /* ConstellationCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301219D92FBAE4110071B4BB /* ConstellationCard.swift */; };
+		30121A2C2FBAE4110071B4BB /* ConstellationDetailCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301219DA2FBAE4110071B4BB /* ConstellationDetailCard.swift */; };
+		30121A2D2FBAE4110071B4BB /* EventCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301219DB2FBAE4110071B4BB /* EventCard.swift */; };
+		30121A2E2FBAE4110071B4BB /* FilterChip.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301219DC2FBAE4110071B4BB /* FilterChip.swift */; };
+		30121A2F2FBAE4110071B4BB /* ObservationCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301219DD2FBAE4110071B4BB /* ObservationCard.swift */; };
+		30121A302FBAE4110071B4BB /* ObservationRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301219DE2FBAE4110071B4BB /* ObservationRow.swift */; };
+		30121A312FBAE4110071B4BB /* StarDetailRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301219DF2FBAE4110071B4BB /* StarDetailRow.swift */; };
+		30121A322FBAE4110071B4BB /* StarRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301219E02FBAE4110071B4BB /* StarRow.swift */; };
+		30121A332FBAE4110071B4BB /* StatCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301219E12FBAE4110071B4BB /* StatCard.swift */; };
+		30121A342FBAE4110071B4BB /* CelestialExternalLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301219E32FBAE4110071B4BB /* CelestialExternalLink.swift */; };
+		30121A352FBAE4110071B4BB /* CelestialCardStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301219E52FBAE4110071B4BB /* CelestialCardStyle.swift */; };
+		30121A362FBAE4110071B4BB /* CelestialColors.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301219E62FBAE4110071B4BB /* CelestialColors.swift */; };
+		30121A372FBAE4110071B4BB /* DateFormatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301219E82FBAE4110071B4BB /* DateFormatting.swift */; };
+		30121A382FBAE4110071B4BB /* RelativeEventText.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301219E92FBAE4110071B4BB /* RelativeEventText.swift */; };
+		30121A392FBAE4110071B4BB /* AstronomicalEvent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301219EC2FBAE4110071B4BB /* AstronomicalEvent.swift */; };
+		30121A3A2FBAE4110071B4BB /* Constellation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301219ED2FBAE4110071B4BB /* Constellation.swift */; };
+		30121A3B2FBAE4110071B4BB /* Hemisphere.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301219EE2FBAE4110071B4BB /* Hemisphere.swift */; };
+		30121A3C2FBAE4110071B4BB /* Observation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301219EF2FBAE4110071B4BB /* Observation.swift */; };
+		30121A3D2FBAE4110071B4BB /* ObservationSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301219F02FBAE4110071B4BB /* ObservationSession.swift */; };
+		30121A3E2FBAE4110071B4BB /* Star.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301219F12FBAE4110071B4BB /* Star.swift */; };
+		30121A3F2FBAE4110071B4BB /* StarBrightness.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301219F22FBAE4110071B4BB /* StarBrightness.swift */; };
+		30121A402FBAE4110071B4BB /* Visibility.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301219F32FBAE4110071B4BB /* Visibility.swift */; };
+		30121A412FBAE4110071B4BB /* AppRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301219F52FBAE4110071B4BB /* AppRouter.swift */; };
+		30121A422FBAE4110071B4BB /* PersistenceManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301219F62FBAE4110071B4BB /* PersistenceManager.swift */; };
+		30121A432FBAE4110071B4BB /* PrivacyWebView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301219F72FBAE4110071B4BB /* PrivacyWebView.swift */; };
+		30121A442FBAE4110071B4BB /* SaveService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301219F82FBAE4110071B4BB /* SaveService.swift */; };
+		30121A452FBAE4110071B4BB /* StartMainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301219F92FBAE4110071B4BB /* StartMainView.swift */; };
+		30121A462FBAE4110071B4BB /* CelestialLogViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301219FB2FBAE4110071B4BB /* CelestialLogViewModel.swift */; };
+		30121A472FBAE4110071B4BB /* SettingsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301219FC2FBAE4110071B4BB /* SettingsViewModel.swift */; };
+		30121A482FBAE4110071B4BB /* AddConstellationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301219FE2FBAE4110071B4BB /* AddConstellationView.swift */; };
+		30121A492FBAE4110071B4BB /* ConstellationDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301219FF2FBAE4110071B4BB /* ConstellationDetailView.swift */; };
+		30121A4A2FBAE4110071B4BB /* ConstellationsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30121A002FBAE4110071B4BB /* ConstellationsView.swift */; };
+		30121A4B2FBAE4110071B4BB /* AddEventView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30121A032FBAE4110071B4BB /* AddEventView.swift */; };
+		30121A4C2FBAE4110071B4BB /* EventsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30121A042FBAE4110071B4BB /* EventsView.swift */; };
+		30121A4D2FBAE4110071B4BB /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30121A062FBAE4110071B4BB /* HomeView.swift */; };
+		30121A4E2FBAE4110071B4BB /* HomeWidgets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30121A072FBAE4110071B4BB /* HomeWidgets.swift */; };
+		30121A4F2FBAE4110071B4BB /* AddObservationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30121A092FBAE4110071B4BB /* AddObservationView.swift */; };
+		30121A502FBAE4110071B4BB /* ObservationDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30121A0A2FBAE4110071B4BB /* ObservationDetailView.swift */; };
+		30121A512FBAE4110071B4BB /* ObservationsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30121A0B2FBAE4110071B4BB /* ObservationsView.swift */; };
+		30121A522FBAE4110071B4BB /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30121A0D2FBAE4110071B4BB /* OnboardingView.swift */; };
+		30121A532FBAE4110071B4BB /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30121A0F2FBAE4110071B4BB /* ContentView.swift */; };
+		30121A542FBAE4110071B4BB /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30121A112FBAE4110071B4BB /* SettingsView.swift */; };
+		30121A552FBAE4110071B4BB /* AddStarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30121A132FBAE4110071B4BB /* AddStarView.swift */; };
+		30121A562FBAE4110071B4BB /* StarDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30121A142FBAE4110071B4BB /* StarDetailView.swift */; };
+		30121A572FBAE4110071B4BB /* StarsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30121A152FBAE4110071B4BB /* StarsView.swift */; };
+		30121A582FBAE4110071B4BB /* StatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30121A172FBAE4110071B4BB /* StatsView.swift */; };
+		30121A592FBAE4110071B4BB /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30121A1A2FBAE4110071B4BB /* AppDelegate.swift */; };
+		30121A5A2FBAE4110071B4BB /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30121A212FBAE4110071B4BB /* SceneDelegate.swift */; };
+		30121A5B2FBAE4110071B4BB /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30121A222FBAE4110071B4BB /* ViewController.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
+		26C7DBEF6C522BA358B366D5 /* Pods-162CelestialLog.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-162CelestialLog.debug.xcconfig"; path = "Target Support Files/Pods-162CelestialLog/Pods-162CelestialLog.debug.xcconfig"; sourceTree = "<group>"; };
 		300F82332FB509CE00A41BC2 /* 162CelestialLog.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = 162CelestialLog.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		301219D62FBAE4110071B4BB /* CelestialEmptyState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CelestialEmptyState.swift; sourceTree = "<group>"; };
+		301219D72FBAE4110071B4BB /* CelestialSearchBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CelestialSearchBar.swift; sourceTree = "<group>"; };
+		301219D82FBAE4110071B4BB /* CelestialSectionHeader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CelestialSectionHeader.swift; sourceTree = "<group>"; };
+		301219D92FBAE4110071B4BB /* ConstellationCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConstellationCard.swift; sourceTree = "<group>"; };
+		301219DA2FBAE4110071B4BB /* ConstellationDetailCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConstellationDetailCard.swift; sourceTree = "<group>"; };
+		301219DB2FBAE4110071B4BB /* EventCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventCard.swift; sourceTree = "<group>"; };
+		301219DC2FBAE4110071B4BB /* FilterChip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilterChip.swift; sourceTree = "<group>"; };
+		301219DD2FBAE4110071B4BB /* ObservationCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ObservationCard.swift; sourceTree = "<group>"; };
+		301219DE2FBAE4110071B4BB /* ObservationRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ObservationRow.swift; sourceTree = "<group>"; };
+		301219DF2FBAE4110071B4BB /* StarDetailRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StarDetailRow.swift; sourceTree = "<group>"; };
+		301219E02FBAE4110071B4BB /* StarRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StarRow.swift; sourceTree = "<group>"; };
+		301219E12FBAE4110071B4BB /* StatCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatCard.swift; sourceTree = "<group>"; };
+		301219E32FBAE4110071B4BB /* CelestialExternalLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CelestialExternalLink.swift; sourceTree = "<group>"; };
+		301219E52FBAE4110071B4BB /* CelestialCardStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CelestialCardStyle.swift; sourceTree = "<group>"; };
+		301219E62FBAE4110071B4BB /* CelestialColors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CelestialColors.swift; sourceTree = "<group>"; };
+		301219E82FBAE4110071B4BB /* DateFormatting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DateFormatting.swift; sourceTree = "<group>"; };
+		301219E92FBAE4110071B4BB /* RelativeEventText.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RelativeEventText.swift; sourceTree = "<group>"; };
+		301219EC2FBAE4110071B4BB /* AstronomicalEvent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AstronomicalEvent.swift; sourceTree = "<group>"; };
+		301219ED2FBAE4110071B4BB /* Constellation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constellation.swift; sourceTree = "<group>"; };
+		301219EE2FBAE4110071B4BB /* Hemisphere.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Hemisphere.swift; sourceTree = "<group>"; };
+		301219EF2FBAE4110071B4BB /* Observation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Observation.swift; sourceTree = "<group>"; };
+		301219F02FBAE4110071B4BB /* ObservationSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ObservationSession.swift; sourceTree = "<group>"; };
+		301219F12FBAE4110071B4BB /* Star.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Star.swift; sourceTree = "<group>"; };
+		301219F22FBAE4110071B4BB /* StarBrightness.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StarBrightness.swift; sourceTree = "<group>"; };
+		301219F32FBAE4110071B4BB /* Visibility.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Visibility.swift; sourceTree = "<group>"; };
+		301219F52FBAE4110071B4BB /* AppRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRouter.swift; sourceTree = "<group>"; };
+		301219F62FBAE4110071B4BB /* PersistenceManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceManager.swift; sourceTree = "<group>"; };
+		301219F72FBAE4110071B4BB /* PrivacyWebView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivacyWebView.swift; sourceTree = "<group>"; };
+		301219F82FBAE4110071B4BB /* SaveService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SaveService.swift; sourceTree = "<group>"; };
+		301219F92FBAE4110071B4BB /* StartMainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StartMainView.swift; sourceTree = "<group>"; };
+		301219FB2FBAE4110071B4BB /* CelestialLogViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CelestialLogViewModel.swift; sourceTree = "<group>"; };
+		301219FC2FBAE4110071B4BB /* SettingsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsViewModel.swift; sourceTree = "<group>"; };
+		301219FE2FBAE4110071B4BB /* AddConstellationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddConstellationView.swift; sourceTree = "<group>"; };
+		301219FF2FBAE4110071B4BB /* ConstellationDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConstellationDetailView.swift; sourceTree = "<group>"; };
+		30121A002FBAE4110071B4BB /* ConstellationsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConstellationsView.swift; sourceTree = "<group>"; };
+		30121A032FBAE4110071B4BB /* AddEventView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddEventView.swift; sourceTree = "<group>"; };
+		30121A042FBAE4110071B4BB /* EventsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventsView.swift; sourceTree = "<group>"; };
+		30121A062FBAE4110071B4BB /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		30121A072FBAE4110071B4BB /* HomeWidgets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeWidgets.swift; sourceTree = "<group>"; };
+		30121A092FBAE4110071B4BB /* AddObservationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddObservationView.swift; sourceTree = "<group>"; };
+		30121A0A2FBAE4110071B4BB /* ObservationDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ObservationDetailView.swift; sourceTree = "<group>"; };
+		30121A0B2FBAE4110071B4BB /* ObservationsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ObservationsView.swift; sourceTree = "<group>"; };
+		30121A0D2FBAE4110071B4BB /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		30121A0F2FBAE4110071B4BB /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		30121A112FBAE4110071B4BB /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		30121A132FBAE4110071B4BB /* AddStarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddStarView.swift; sourceTree = "<group>"; };
+		30121A142FBAE4110071B4BB /* StarDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StarDetailView.swift; sourceTree = "<group>"; };
+		30121A152FBAE4110071B4BB /* StarsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StarsView.swift; sourceTree = "<group>"; };
+		30121A172FBAE4110071B4BB /* StatsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsView.swift; sourceTree = "<group>"; };
+		30121A1A2FBAE4110071B4BB /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		30121A1B2FBAE4110071B4BB /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		30121A1C2FBAE4110071B4BB /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		30121A1D2FBAE4110071B4BB /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		30121A1F2FBAE4110071B4BB /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		30121A212FBAE4110071B4BB /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		30121A222FBAE4110071B4BB /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		764B682C56FB5CFC7D47219B /* Pods_162CelestialLog.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_162CelestialLog.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		A61E93D0D59B8CE11187394B /* Pods-162CelestialLog.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-162CelestialLog.release.xcconfig"; path = "Target Support Files/Pods-162CelestialLog/Pods-162CelestialLog.release.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		300F82452FB509D000A41BC2 /* Exceptions for "162CelestialLog" folder in "162CelestialLog" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Info.plist,
-			);
-			target = 300F82322FB509CE00A41BC2 /* 162CelestialLog */;
-		};
-/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		300F82352FB509CE00A41BC2 /* 162CelestialLog */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				300F82452FB509D000A41BC2 /* Exceptions for "162CelestialLog" folder in "162CelestialLog" target */,
-			);
-			path = 162CelestialLog;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		300F82302FB509CE00A41BC2 /* Frameworks */ = {
@@ -42,11 +138,22 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		26907BCBAC1B4B7FE5F35C72 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				26C7DBEF6C522BA358B366D5 /* Pods-162CelestialLog.debug.xcconfig */,
+				A61E93D0D59B8CE11187394B /* Pods-162CelestialLog.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
 		300F822A2FB509CE00A41BC2 = {
 			isa = PBXGroup;
 			children = (
-				300F82352FB509CE00A41BC2 /* 162CelestialLog */,
+				30121A232FBAE4110071B4BB /* 162CelestialLog */,
 				300F82342FB509CE00A41BC2 /* Products */,
+				26907BCBAC1B4B7FE5F35C72 /* Pods */,
+				C1F315F00A55ABCC1DBC8B7C /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -58,6 +165,229 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		301219E22FBAE4110071B4BB /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				301219D62FBAE4110071B4BB /* CelestialEmptyState.swift */,
+				301219D72FBAE4110071B4BB /* CelestialSearchBar.swift */,
+				301219D82FBAE4110071B4BB /* CelestialSectionHeader.swift */,
+				301219D92FBAE4110071B4BB /* ConstellationCard.swift */,
+				301219DA2FBAE4110071B4BB /* ConstellationDetailCard.swift */,
+				301219DB2FBAE4110071B4BB /* EventCard.swift */,
+				301219DC2FBAE4110071B4BB /* FilterChip.swift */,
+				301219DD2FBAE4110071B4BB /* ObservationCard.swift */,
+				301219DE2FBAE4110071B4BB /* ObservationRow.swift */,
+				301219DF2FBAE4110071B4BB /* StarDetailRow.swift */,
+				301219E02FBAE4110071B4BB /* StarRow.swift */,
+				301219E12FBAE4110071B4BB /* StatCard.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		301219E42FBAE4110071B4BB /* App */ = {
+			isa = PBXGroup;
+			children = (
+				301219E32FBAE4110071B4BB /* CelestialExternalLink.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		301219E72FBAE4110071B4BB /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				301219E52FBAE4110071B4BB /* CelestialCardStyle.swift */,
+				301219E62FBAE4110071B4BB /* CelestialColors.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		301219EA2FBAE4110071B4BB /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				301219E82FBAE4110071B4BB /* DateFormatting.swift */,
+				301219E92FBAE4110071B4BB /* RelativeEventText.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		301219EB2FBAE4110071B4BB /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				301219E42FBAE4110071B4BB /* App */,
+				301219E72FBAE4110071B4BB /* Theme */,
+				301219EA2FBAE4110071B4BB /* Utilities */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		301219F42FBAE4110071B4BB /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				301219EC2FBAE4110071B4BB /* AstronomicalEvent.swift */,
+				301219ED2FBAE4110071B4BB /* Constellation.swift */,
+				301219EE2FBAE4110071B4BB /* Hemisphere.swift */,
+				301219EF2FBAE4110071B4BB /* Observation.swift */,
+				301219F02FBAE4110071B4BB /* ObservationSession.swift */,
+				301219F12FBAE4110071B4BB /* Star.swift */,
+				301219F22FBAE4110071B4BB /* StarBrightness.swift */,
+				301219F32FBAE4110071B4BB /* Visibility.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		301219FA2FBAE4110071B4BB /* Router */ = {
+			isa = PBXGroup;
+			children = (
+				301219F52FBAE4110071B4BB /* AppRouter.swift */,
+				301219F62FBAE4110071B4BB /* PersistenceManager.swift */,
+				301219F72FBAE4110071B4BB /* PrivacyWebView.swift */,
+				301219F82FBAE4110071B4BB /* SaveService.swift */,
+				301219F92FBAE4110071B4BB /* StartMainView.swift */,
+			);
+			path = Router;
+			sourceTree = "<group>";
+		};
+		301219FD2FBAE4110071B4BB /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				301219FB2FBAE4110071B4BB /* CelestialLogViewModel.swift */,
+				301219FC2FBAE4110071B4BB /* SettingsViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		30121A012FBAE4110071B4BB /* Constellations */ = {
+			isa = PBXGroup;
+			children = (
+				301219FE2FBAE4110071B4BB /* AddConstellationView.swift */,
+				301219FF2FBAE4110071B4BB /* ConstellationDetailView.swift */,
+				30121A002FBAE4110071B4BB /* ConstellationsView.swift */,
+			);
+			path = Constellations;
+			sourceTree = "<group>";
+		};
+		30121A022FBAE4110071B4BB /* Dashboard */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Dashboard;
+			sourceTree = "<group>";
+		};
+		30121A052FBAE4110071B4BB /* Events */ = {
+			isa = PBXGroup;
+			children = (
+				30121A032FBAE4110071B4BB /* AddEventView.swift */,
+				30121A042FBAE4110071B4BB /* EventsView.swift */,
+			);
+			path = Events;
+			sourceTree = "<group>";
+		};
+		30121A082FBAE4110071B4BB /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				30121A062FBAE4110071B4BB /* HomeView.swift */,
+				30121A072FBAE4110071B4BB /* HomeWidgets.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		30121A0C2FBAE4110071B4BB /* Observations */ = {
+			isa = PBXGroup;
+			children = (
+				30121A092FBAE4110071B4BB /* AddObservationView.swift */,
+				30121A0A2FBAE4110071B4BB /* ObservationDetailView.swift */,
+				30121A0B2FBAE4110071B4BB /* ObservationsView.swift */,
+			);
+			path = Observations;
+			sourceTree = "<group>";
+		};
+		30121A0E2FBAE4110071B4BB /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				30121A0D2FBAE4110071B4BB /* OnboardingView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		30121A102FBAE4110071B4BB /* Root */ = {
+			isa = PBXGroup;
+			children = (
+				30121A0F2FBAE4110071B4BB /* ContentView.swift */,
+			);
+			path = Root;
+			sourceTree = "<group>";
+		};
+		30121A122FBAE4110071B4BB /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				30121A112FBAE4110071B4BB /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		30121A162FBAE4110071B4BB /* Stars */ = {
+			isa = PBXGroup;
+			children = (
+				30121A132FBAE4110071B4BB /* AddStarView.swift */,
+				30121A142FBAE4110071B4BB /* StarDetailView.swift */,
+				30121A152FBAE4110071B4BB /* StarsView.swift */,
+			);
+			path = Stars;
+			sourceTree = "<group>";
+		};
+		30121A182FBAE4110071B4BB /* Stats */ = {
+			isa = PBXGroup;
+			children = (
+				30121A172FBAE4110071B4BB /* StatsView.swift */,
+			);
+			path = Stats;
+			sourceTree = "<group>";
+		};
+		30121A192FBAE4110071B4BB /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				30121A012FBAE4110071B4BB /* Constellations */,
+				30121A022FBAE4110071B4BB /* Dashboard */,
+				30121A052FBAE4110071B4BB /* Events */,
+				30121A082FBAE4110071B4BB /* Home */,
+				30121A0C2FBAE4110071B4BB /* Observations */,
+				30121A0E2FBAE4110071B4BB /* Onboarding */,
+				30121A102FBAE4110071B4BB /* Root */,
+				30121A122FBAE4110071B4BB /* Settings */,
+				30121A162FBAE4110071B4BB /* Stars */,
+				30121A182FBAE4110071B4BB /* Stats */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		30121A232FBAE4110071B4BB /* 162CelestialLog */ = {
+			isa = PBXGroup;
+			children = (
+				301219E22FBAE4110071B4BB /* Components */,
+				301219EB2FBAE4110071B4BB /* Core */,
+				301219F42FBAE4110071B4BB /* Models */,
+				301219FA2FBAE4110071B4BB /* Router */,
+				301219FD2FBAE4110071B4BB /* ViewModels */,
+				30121A192FBAE4110071B4BB /* Views */,
+				30121A1A2FBAE4110071B4BB /* AppDelegate.swift */,
+				30121A1B2FBAE4110071B4BB /* Assets.xcassets */,
+				30121A1C2FBAE4110071B4BB /* Info.plist */,
+				30121A1E2FBAE4110071B4BB /* LaunchScreen.storyboard */,
+				30121A202FBAE4110071B4BB /* Main.storyboard */,
+				30121A212FBAE4110071B4BB /* SceneDelegate.swift */,
+				30121A222FBAE4110071B4BB /* ViewController.swift */,
+			);
+			path = 162CelestialLog;
+			sourceTree = "<group>";
+		};
+		C1F315F00A55ABCC1DBC8B7C /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				764B682C56FB5CFC7D47219B /* Pods_162CelestialLog.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -65,6 +395,7 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 300F82462FB509D000A41BC2 /* Build configuration list for PBXNativeTarget "162CelestialLog" */;
 			buildPhases = (
+				E4E933EDB70869D6C4CA653B /* [CP] Check Pods Manifest.lock */,
 				300F822F2FB509CE00A41BC2 /* Sources */,
 				300F82302FB509CE00A41BC2 /* Frameworks */,
 				300F82312FB509CE00A41BC2 /* Resources */,
@@ -73,12 +404,7 @@
 			);
 			dependencies = (
 			);
-			fileSystemSynchronizedGroups = (
-				300F82352FB509CE00A41BC2 /* 162CelestialLog */,
-			);
 			name = 162CelestialLog;
-			packageProductDependencies = (
-			);
 			productName = 162CelestialLog;
 			productReference = 300F82332FB509CE00A41BC2 /* 162CelestialLog.app */;
 			productType = "com.apple.product-type.application";
@@ -99,6 +425,7 @@
 				};
 			};
 			buildConfigurationList = 300F822E2FB509CE00A41BC2 /* Build configuration list for PBXProject "162CelestialLog" */;
+			compatibilityVersion = "Xcode 15.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -106,8 +433,6 @@
 				Base,
 			);
 			mainGroup = 300F822A2FB509CE00A41BC2;
-			minimizedProjectReferenceProxies = 1;
-			preferredProjectObjectVersion = 77;
 			productRefGroup = 300F82342FB509CE00A41BC2 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -122,24 +447,124 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				30121A242FBAE4110071B4BB /* Assets.xcassets in Resources */,
+				30121A262FBAE4110071B4BB /* LaunchScreen.storyboard in Resources */,
+				30121A272FBAE4110071B4BB /* Main.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		E4E933EDB70869D6C4CA653B /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-162CelestialLog-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		300F822F2FB509CE00A41BC2 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				30121A282FBAE4110071B4BB /* CelestialEmptyState.swift in Sources */,
+				30121A292FBAE4110071B4BB /* CelestialSearchBar.swift in Sources */,
+				30121A2A2FBAE4110071B4BB /* CelestialSectionHeader.swift in Sources */,
+				30121A2B2FBAE4110071B4BB /* ConstellationCard.swift in Sources */,
+				30121A2C2FBAE4110071B4BB /* ConstellationDetailCard.swift in Sources */,
+				30121A2D2FBAE4110071B4BB /* EventCard.swift in Sources */,
+				30121A2E2FBAE4110071B4BB /* FilterChip.swift in Sources */,
+				30121A2F2FBAE4110071B4BB /* ObservationCard.swift in Sources */,
+				30121A302FBAE4110071B4BB /* ObservationRow.swift in Sources */,
+				30121A312FBAE4110071B4BB /* StarDetailRow.swift in Sources */,
+				30121A322FBAE4110071B4BB /* StarRow.swift in Sources */,
+				30121A332FBAE4110071B4BB /* StatCard.swift in Sources */,
+				30121A342FBAE4110071B4BB /* CelestialExternalLink.swift in Sources */,
+				30121A352FBAE4110071B4BB /* CelestialCardStyle.swift in Sources */,
+				30121A362FBAE4110071B4BB /* CelestialColors.swift in Sources */,
+				30121A372FBAE4110071B4BB /* DateFormatting.swift in Sources */,
+				30121A382FBAE4110071B4BB /* RelativeEventText.swift in Sources */,
+				30121A392FBAE4110071B4BB /* AstronomicalEvent.swift in Sources */,
+				30121A3A2FBAE4110071B4BB /* Constellation.swift in Sources */,
+				30121A3B2FBAE4110071B4BB /* Hemisphere.swift in Sources */,
+				30121A3C2FBAE4110071B4BB /* Observation.swift in Sources */,
+				30121A3D2FBAE4110071B4BB /* ObservationSession.swift in Sources */,
+				30121A3E2FBAE4110071B4BB /* Star.swift in Sources */,
+				30121A3F2FBAE4110071B4BB /* StarBrightness.swift in Sources */,
+				30121A402FBAE4110071B4BB /* Visibility.swift in Sources */,
+				30121A412FBAE4110071B4BB /* AppRouter.swift in Sources */,
+				30121A422FBAE4110071B4BB /* PersistenceManager.swift in Sources */,
+				30121A432FBAE4110071B4BB /* PrivacyWebView.swift in Sources */,
+				30121A442FBAE4110071B4BB /* SaveService.swift in Sources */,
+				30121A452FBAE4110071B4BB /* StartMainView.swift in Sources */,
+				30121A462FBAE4110071B4BB /* CelestialLogViewModel.swift in Sources */,
+				30121A472FBAE4110071B4BB /* SettingsViewModel.swift in Sources */,
+				30121A482FBAE4110071B4BB /* AddConstellationView.swift in Sources */,
+				30121A492FBAE4110071B4BB /* ConstellationDetailView.swift in Sources */,
+				30121A4A2FBAE4110071B4BB /* ConstellationsView.swift in Sources */,
+				30121A4B2FBAE4110071B4BB /* AddEventView.swift in Sources */,
+				30121A4C2FBAE4110071B4BB /* EventsView.swift in Sources */,
+				30121A4D2FBAE4110071B4BB /* HomeView.swift in Sources */,
+				30121A4E2FBAE4110071B4BB /* HomeWidgets.swift in Sources */,
+				30121A4F2FBAE4110071B4BB /* AddObservationView.swift in Sources */,
+				30121A502FBAE4110071B4BB /* ObservationDetailView.swift in Sources */,
+				30121A512FBAE4110071B4BB /* ObservationsView.swift in Sources */,
+				30121A522FBAE4110071B4BB /* OnboardingView.swift in Sources */,
+				30121A532FBAE4110071B4BB /* ContentView.swift in Sources */,
+				30121A542FBAE4110071B4BB /* SettingsView.swift in Sources */,
+				30121A552FBAE4110071B4BB /* AddStarView.swift in Sources */,
+				30121A562FBAE4110071B4BB /* StarDetailView.swift in Sources */,
+				30121A572FBAE4110071B4BB /* StarsView.swift in Sources */,
+				30121A582FBAE4110071B4BB /* StatsView.swift in Sources */,
+				30121A592FBAE4110071B4BB /* AppDelegate.swift in Sources */,
+				30121A5A2FBAE4110071B4BB /* SceneDelegate.swift in Sources */,
+				30121A5B2FBAE4110071B4BB /* ViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXVariantGroup section */
+		30121A1E2FBAE4110071B4BB /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				30121A1D2FBAE4110071B4BB /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		30121A202FBAE4110071B4BB /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				30121A1F2FBAE4110071B4BB /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
 /* Begin XCBuildConfiguration section */
 		300F82472FB509D000A41BC2 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 26C7DBEF6C522BA358B366D5 /* Pods-162CelestialLog.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -147,30 +572,37 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 162CelestialLog/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Constellation Log";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "home.-62CelestialLog";
+				PRODUCT_BUNDLE_IDENTIFIER = com.chl.c0nst3ll6t10nl0g;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Debug;
 		};
 		300F82482FB509D000A41BC2 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = A61E93D0D59B8CE11187394B /* Pods-162CelestialLog.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -178,25 +610,31 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 162CelestialLog/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Constellation Log";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "home.-62CelestialLog";
+				PRODUCT_BUNDLE_IDENTIFIER = com.chl.c0nst3ll6t10nl0g;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Release;
 		};
