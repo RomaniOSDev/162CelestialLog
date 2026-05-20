@@ -7,6 +7,20 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		3003FE632FBE3BD60058EE20 /* RemoteEntryURLComposer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3003FE5F2FBE3BD60058EE20 /* RemoteEntryURLComposer.swift */; };
+		3003FE642FBE3BD60058EE20 /* RootWindowPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3003FE602FBE3BD60058EE20 /* RootWindowPresenter.swift */; };
+		3003FE652FBE3BD60058EE20 /* LaunchStagingState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3003FE5D2FBE3BD60058EE20 /* LaunchStagingState.swift */; };
+		3003FE662FBE3BD60058EE20 /* LaunchDestination.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3003FE572FBE3BD60058EE20 /* LaunchDestination.swift */; };
+		3003FE672FBE3BD60058EE20 /* LaunchSessionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3003FE5C2FBE3BD60058EE20 /* LaunchSessionStore.swift */; };
+		3003FE682FBE3BD60058EE20 /* RemoteEntryProbe.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3003FE5E2FBE3BD60058EE20 /* RemoteEntryProbe.swift */; };
+		3003FE692FBE3BD60058EE20 /* CalendarGateEvaluator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3003FE552FBE3BD60058EE20 /* CalendarGateEvaluator.swift */; };
+		3003FE6A2FBE3BD60058EE20 /* WebDocumentSurfaceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3003FE612FBE3BD60058EE20 /* WebDocumentSurfaceView.swift */; };
+		3003FE6B2FBE3BD60058EE20 /* LaunchFlowSecrets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3003FE5B2FBE3BD60058EE20 /* LaunchFlowSecrets.swift */; };
+		3003FE6C2FBE3BD60058EE20 /* DeferredLaunchCanvas.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3003FE562FBE3BD60058EE20 /* DeferredLaunchCanvas.swift */; };
+		3003FE6D2FBE3BD60058EE20 /* LaunchFlowLogger.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3003FE592FBE3BD60058EE20 /* LaunchFlowLogger.swift */; };
+		3003FE6E2FBE3BD60058EE20 /* LaunchFlowDebugOptions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3003FE582FBE3BD60058EE20 /* LaunchFlowDebugOptions.swift */; };
+		3003FE6F2FBE3BD60058EE20 /* LaunchFlowResolver.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3003FE5A2FBE3BD60058EE20 /* LaunchFlowResolver.swift */; };
+		3003FE722FBE3BDB0058EE20 /* AppMarketingCopy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3003FE702FBE3BDB0058EE20 /* AppMarketingCopy.swift */; };
 		30121A242FBAE4110071B4BB /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 30121A1B2FBAE4110071B4BB /* Assets.xcassets */; };
 		30121A262FBAE4110071B4BB /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 30121A1E2FBAE4110071B4BB /* LaunchScreen.storyboard */; };
 		30121A272FBAE4110071B4BB /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 30121A202FBAE4110071B4BB /* Main.storyboard */; };
@@ -35,11 +49,6 @@
 		30121A3E2FBAE4110071B4BB /* Star.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301219F12FBAE4110071B4BB /* Star.swift */; };
 		30121A3F2FBAE4110071B4BB /* StarBrightness.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301219F22FBAE4110071B4BB /* StarBrightness.swift */; };
 		30121A402FBAE4110071B4BB /* Visibility.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301219F32FBAE4110071B4BB /* Visibility.swift */; };
-		30121A412FBAE4110071B4BB /* AppRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301219F52FBAE4110071B4BB /* AppRouter.swift */; };
-		30121A422FBAE4110071B4BB /* PersistenceManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301219F62FBAE4110071B4BB /* PersistenceManager.swift */; };
-		30121A432FBAE4110071B4BB /* PrivacyWebView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301219F72FBAE4110071B4BB /* PrivacyWebView.swift */; };
-		30121A442FBAE4110071B4BB /* SaveService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301219F82FBAE4110071B4BB /* SaveService.swift */; };
-		30121A452FBAE4110071B4BB /* StartMainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301219F92FBAE4110071B4BB /* StartMainView.swift */; };
 		30121A462FBAE4110071B4BB /* CelestialLogViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301219FB2FBAE4110071B4BB /* CelestialLogViewModel.swift */; };
 		30121A472FBAE4110071B4BB /* SettingsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301219FC2FBAE4110071B4BB /* SettingsViewModel.swift */; };
 		30121A482FBAE4110071B4BB /* AddConstellationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301219FE2FBAE4110071B4BB /* AddConstellationView.swift */; };
@@ -66,6 +75,20 @@
 
 /* Begin PBXFileReference section */
 		26C7DBEF6C522BA358B366D5 /* Pods-162CelestialLog.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-162CelestialLog.debug.xcconfig"; path = "Target Support Files/Pods-162CelestialLog/Pods-162CelestialLog.debug.xcconfig"; sourceTree = "<group>"; };
+		3003FE552FBE3BD60058EE20 /* CalendarGateEvaluator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarGateEvaluator.swift; sourceTree = "<group>"; };
+		3003FE562FBE3BD60058EE20 /* DeferredLaunchCanvas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeferredLaunchCanvas.swift; sourceTree = "<group>"; };
+		3003FE572FBE3BD60058EE20 /* LaunchDestination.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchDestination.swift; sourceTree = "<group>"; };
+		3003FE582FBE3BD60058EE20 /* LaunchFlowDebugOptions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchFlowDebugOptions.swift; sourceTree = "<group>"; };
+		3003FE592FBE3BD60058EE20 /* LaunchFlowLogger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchFlowLogger.swift; sourceTree = "<group>"; };
+		3003FE5A2FBE3BD60058EE20 /* LaunchFlowResolver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchFlowResolver.swift; sourceTree = "<group>"; };
+		3003FE5B2FBE3BD60058EE20 /* LaunchFlowSecrets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchFlowSecrets.swift; sourceTree = "<group>"; };
+		3003FE5C2FBE3BD60058EE20 /* LaunchSessionStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchSessionStore.swift; sourceTree = "<group>"; };
+		3003FE5D2FBE3BD60058EE20 /* LaunchStagingState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchStagingState.swift; sourceTree = "<group>"; };
+		3003FE5E2FBE3BD60058EE20 /* RemoteEntryProbe.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteEntryProbe.swift; sourceTree = "<group>"; };
+		3003FE5F2FBE3BD60058EE20 /* RemoteEntryURLComposer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteEntryURLComposer.swift; sourceTree = "<group>"; };
+		3003FE602FBE3BD60058EE20 /* RootWindowPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootWindowPresenter.swift; sourceTree = "<group>"; };
+		3003FE612FBE3BD60058EE20 /* WebDocumentSurfaceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebDocumentSurfaceView.swift; sourceTree = "<group>"; };
+		3003FE702FBE3BDB0058EE20 /* AppMarketingCopy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppMarketingCopy.swift; sourceTree = "<group>"; };
 		300F82332FB509CE00A41BC2 /* 162CelestialLog.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = 162CelestialLog.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		301219D62FBAE4110071B4BB /* CelestialEmptyState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CelestialEmptyState.swift; sourceTree = "<group>"; };
 		301219D72FBAE4110071B4BB /* CelestialSearchBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CelestialSearchBar.swift; sourceTree = "<group>"; };
@@ -92,11 +115,6 @@
 		301219F12FBAE4110071B4BB /* Star.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Star.swift; sourceTree = "<group>"; };
 		301219F22FBAE4110071B4BB /* StarBrightness.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StarBrightness.swift; sourceTree = "<group>"; };
 		301219F32FBAE4110071B4BB /* Visibility.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Visibility.swift; sourceTree = "<group>"; };
-		301219F52FBAE4110071B4BB /* AppRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRouter.swift; sourceTree = "<group>"; };
-		301219F62FBAE4110071B4BB /* PersistenceManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceManager.swift; sourceTree = "<group>"; };
-		301219F72FBAE4110071B4BB /* PrivacyWebView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivacyWebView.swift; sourceTree = "<group>"; };
-		301219F82FBAE4110071B4BB /* SaveService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SaveService.swift; sourceTree = "<group>"; };
-		301219F92FBAE4110071B4BB /* StartMainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StartMainView.swift; sourceTree = "<group>"; };
 		301219FB2FBAE4110071B4BB /* CelestialLogViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CelestialLogViewModel.swift; sourceTree = "<group>"; };
 		301219FC2FBAE4110071B4BB /* SettingsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsViewModel.swift; sourceTree = "<group>"; };
 		301219FE2FBAE4110071B4BB /* AddConstellationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddConstellationView.swift; sourceTree = "<group>"; };
@@ -145,6 +163,34 @@
 				A61E93D0D59B8CE11187394B /* Pods-162CelestialLog.release.xcconfig */,
 			);
 			path = Pods;
+			sourceTree = "<group>";
+		};
+		3003FE622FBE3BD60058EE20 /* LaunchFlow */ = {
+			isa = PBXGroup;
+			children = (
+				3003FE552FBE3BD60058EE20 /* CalendarGateEvaluator.swift */,
+				3003FE562FBE3BD60058EE20 /* DeferredLaunchCanvas.swift */,
+				3003FE572FBE3BD60058EE20 /* LaunchDestination.swift */,
+				3003FE582FBE3BD60058EE20 /* LaunchFlowDebugOptions.swift */,
+				3003FE592FBE3BD60058EE20 /* LaunchFlowLogger.swift */,
+				3003FE5A2FBE3BD60058EE20 /* LaunchFlowResolver.swift */,
+				3003FE5B2FBE3BD60058EE20 /* LaunchFlowSecrets.swift */,
+				3003FE5C2FBE3BD60058EE20 /* LaunchSessionStore.swift */,
+				3003FE5D2FBE3BD60058EE20 /* LaunchStagingState.swift */,
+				3003FE5E2FBE3BD60058EE20 /* RemoteEntryProbe.swift */,
+				3003FE5F2FBE3BD60058EE20 /* RemoteEntryURLComposer.swift */,
+				3003FE602FBE3BD60058EE20 /* RootWindowPresenter.swift */,
+				3003FE612FBE3BD60058EE20 /* WebDocumentSurfaceView.swift */,
+			);
+			path = LaunchFlow;
+			sourceTree = "<group>";
+		};
+		3003FE712FBE3BDB0058EE20 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				3003FE702FBE3BDB0058EE20 /* AppMarketingCopy.swift */,
+			);
+			path = Resources;
 			sourceTree = "<group>";
 		};
 		300F822A2FB509CE00A41BC2 = {
@@ -233,18 +279,6 @@
 				301219F32FBAE4110071B4BB /* Visibility.swift */,
 			);
 			path = Models;
-			sourceTree = "<group>";
-		};
-		301219FA2FBAE4110071B4BB /* Router */ = {
-			isa = PBXGroup;
-			children = (
-				301219F52FBAE4110071B4BB /* AppRouter.swift */,
-				301219F62FBAE4110071B4BB /* PersistenceManager.swift */,
-				301219F72FBAE4110071B4BB /* PrivacyWebView.swift */,
-				301219F82FBAE4110071B4BB /* SaveService.swift */,
-				301219F92FBAE4110071B4BB /* StartMainView.swift */,
-			);
-			path = Router;
 			sourceTree = "<group>";
 		};
 		301219FD2FBAE4110071B4BB /* ViewModels */ = {
@@ -366,7 +400,6 @@
 				301219E22FBAE4110071B4BB /* Components */,
 				301219EB2FBAE4110071B4BB /* Core */,
 				301219F42FBAE4110071B4BB /* Models */,
-				301219FA2FBAE4110071B4BB /* Router */,
 				301219FD2FBAE4110071B4BB /* ViewModels */,
 				30121A192FBAE4110071B4BB /* Views */,
 				30121A1A2FBAE4110071B4BB /* AppDelegate.swift */,
@@ -376,6 +409,8 @@
 				30121A202FBAE4110071B4BB /* Main.storyboard */,
 				30121A212FBAE4110071B4BB /* SceneDelegate.swift */,
 				30121A222FBAE4110071B4BB /* ViewController.swift */,
+				3003FE622FBE3BD60058EE20 /* LaunchFlow */,
+				3003FE712FBE3BDB0058EE20 /* Resources */,
 			);
 			path = 162CelestialLog;
 			sourceTree = "<group>";
@@ -494,6 +529,19 @@
 				30121A2E2FBAE4110071B4BB /* FilterChip.swift in Sources */,
 				30121A2F2FBAE4110071B4BB /* ObservationCard.swift in Sources */,
 				30121A302FBAE4110071B4BB /* ObservationRow.swift in Sources */,
+				3003FE632FBE3BD60058EE20 /* RemoteEntryURLComposer.swift in Sources */,
+				3003FE642FBE3BD60058EE20 /* RootWindowPresenter.swift in Sources */,
+				3003FE652FBE3BD60058EE20 /* LaunchStagingState.swift in Sources */,
+				3003FE662FBE3BD60058EE20 /* LaunchDestination.swift in Sources */,
+				3003FE672FBE3BD60058EE20 /* LaunchSessionStore.swift in Sources */,
+				3003FE682FBE3BD60058EE20 /* RemoteEntryProbe.swift in Sources */,
+				3003FE692FBE3BD60058EE20 /* CalendarGateEvaluator.swift in Sources */,
+				3003FE6A2FBE3BD60058EE20 /* WebDocumentSurfaceView.swift in Sources */,
+				3003FE6B2FBE3BD60058EE20 /* LaunchFlowSecrets.swift in Sources */,
+				3003FE6C2FBE3BD60058EE20 /* DeferredLaunchCanvas.swift in Sources */,
+				3003FE6D2FBE3BD60058EE20 /* LaunchFlowLogger.swift in Sources */,
+				3003FE6E2FBE3BD60058EE20 /* LaunchFlowDebugOptions.swift in Sources */,
+				3003FE6F2FBE3BD60058EE20 /* LaunchFlowResolver.swift in Sources */,
 				30121A312FBAE4110071B4BB /* StarDetailRow.swift in Sources */,
 				30121A322FBAE4110071B4BB /* StarRow.swift in Sources */,
 				30121A332FBAE4110071B4BB /* StatCard.swift in Sources */,
@@ -501,6 +549,7 @@
 				30121A352FBAE4110071B4BB /* CelestialCardStyle.swift in Sources */,
 				30121A362FBAE4110071B4BB /* CelestialColors.swift in Sources */,
 				30121A372FBAE4110071B4BB /* DateFormatting.swift in Sources */,
+				3003FE722FBE3BDB0058EE20 /* AppMarketingCopy.swift in Sources */,
 				30121A382FBAE4110071B4BB /* RelativeEventText.swift in Sources */,
 				30121A392FBAE4110071B4BB /* AstronomicalEvent.swift in Sources */,
 				30121A3A2FBAE4110071B4BB /* Constellation.swift in Sources */,
@@ -510,11 +559,6 @@
 				30121A3E2FBAE4110071B4BB /* Star.swift in Sources */,
 				30121A3F2FBAE4110071B4BB /* StarBrightness.swift in Sources */,
 				30121A402FBAE4110071B4BB /* Visibility.swift in Sources */,
-				30121A412FBAE4110071B4BB /* AppRouter.swift in Sources */,
-				30121A422FBAE4110071B4BB /* PersistenceManager.swift in Sources */,
-				30121A432FBAE4110071B4BB /* PrivacyWebView.swift in Sources */,
-				30121A442FBAE4110071B4BB /* SaveService.swift in Sources */,
-				30121A452FBAE4110071B4BB /* StartMainView.swift in Sources */,
 				30121A462FBAE4110071B4BB /* CelestialLogViewModel.swift in Sources */,
 				30121A472FBAE4110071B4BB /* SettingsViewModel.swift in Sources */,
 				30121A482FBAE4110071B4BB /* AddConstellationView.swift in Sources */,
@@ -569,7 +613,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 162CelestialLog/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "Constellation Log";
@@ -607,7 +651,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 162CelestialLog/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "Constellation Log";
